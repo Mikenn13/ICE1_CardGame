@@ -1,4 +1,0 @@
-C:\Users\Mikenn\ICE1_CardGame\src\card\Card.java 
-C:\Users\Mikenn\ICE1_CardGame\src\card\CardTrick.java 
-C:\Users\Mikenn\ICE1_CardGame\src\card\Card.java 
-C:\Users\Mikenn\ICE1_CardGame\src\card\CardTrick.java 

@@ -12,4 +12,5 @@ dist/
 nbdist/
 .nb-gradle/
 
-# End of https://www.toptal.com/developers/gitignore/api/netbeans
+# End of https://www.toptal.com/developers/gitignore/api/netbeansout/
+sources.txt
